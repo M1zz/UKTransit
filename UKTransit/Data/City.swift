@@ -35,7 +35,7 @@ enum City {
     /// 이 나라에 처음 온 사람이 타기 전에 알아야 하는 것. 요금처럼 자주 바뀌는 숫자는 적지 않는다.
     static let guide: [GuideStep] = [
         GuideStep(symbol: "creditcard", title: "표를 따로 사지 않아도 돼요",
-                  text: "비접촉 결제가 되는 카드나 휴대폰을 개찰구의 노란 판에 대면 들어갑니다. 해외에서 만든 카드도 대부분 됩니다."),
+                  text: "비접촉 결제가 되는 카드나 휴대폰을 개찰구의 노란 판에 대면 들어갑니다. 해외에서 만든 카드도 많이 되지만, 안 되는 카드도 있습니다."),
         GuideStep(symbol: "arrow.left.arrow.right", title: "들어갈 때와 나갈 때 같은 것으로 찍어요",
                   text: "나갈 때도 같은 카드나 같은 기기를 대야 맞는 요금이 나옵니다. 카드와 휴대폰을 섞어 쓰면 따로 계산됩니다."),
         GuideStep(symbol: "safari", title: "승강장은 방향으로 나뉘어요",

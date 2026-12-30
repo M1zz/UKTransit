@@ -3576,54 +3576,54 @@
         }
       }
     },
-    "비접촉 결제가 되는 카드나 휴대폰을 개찰구의 노란 판에 대면 들어갑니다. 해외에서 만든 카드도 대부분 됩니다." : {
+    "비접촉 결제가 되는 카드나 휴대폰을 개찰구의 노란 판에 대면 들어갑니다. 해외에서 만든 카드도 많이 되지만, 안 되는 카드도 있습니다." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Touch a contactless card or your phone on the yellow reader at the gate. Most cards from abroad work."
+            "value" : "Touch a contactless card or your phone on the yellow reader at the gate. Many cards from abroad work, but some do not."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "비접촉 결제가 되는 카드나 휴대폰을 개찰구의 노란 판에 대면 들어갑니다. 해외에서 만든 카드도 대부분 됩니다."
+            "value" : "비접촉 결제가 되는 카드나 휴대폰을 개찰구의 노란 판에 대면 들어갑니다. 해외에서 만든 카드도 많이 되지만, 안 되는 카드도 있습니다."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "タッチ決済対応のカードやスマートフォンを改札の黄色い読み取り部にタッチすると入れます。海外発行のカードもほとんど使えます。"
+            "value" : "タッチ決済対応のカードやスマートフォンを改札の黄色い読み取り部にタッチすると入れます。海外発行のカードも多くは使えますが、使えないカードもあります。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "把支持非接触支付的银行卡或手机贴在闸机的黄色感应区上就能进站。境外发行的卡大多也能用。"
+            "value" : "把支持非接触支付的银行卡或手机贴在闸机的黄色感应区上就能进站。境外发行的卡很多都能用，但也有不能用的。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "把支援感應支付的信用卡或手機靠在閘門的黃色感應區就能進站。在海外發行的卡片大多也能用。"
+            "value" : "把支援感應支付的信用卡或手機靠在閘門的黃色感應區就能進站。在海外發行的卡片很多都能用，但也有不能用的。"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca una tarjeta sin contacto o tu teléfono al lector amarillo del torniquete para entrar. Casi todas las tarjetas extranjeras funcionan."
+            "value" : "Acerca una tarjeta sin contacto o tu teléfono al lector amarillo del torniquete para entrar. Muchas tarjetas extranjeras funcionan, pero algunas no."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Posez une carte sans contact ou votre téléphone sur le lecteur jaune du portique pour entrer. La plupart des cartes étrangères fonctionnent."
+            "value" : "Posez une carte sans contact ou votre téléphone sur le lecteur jaune du portique pour entrer. Beaucoup de cartes étrangères fonctionnent, mais pas toutes."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Halte eine kontaktlose Karte oder dein Handy an das gelbe Lesegerät an der Sperre. Die meisten Karten aus dem Ausland funktionieren."
+            "value" : "Halte eine kontaktlose Karte oder dein Handy an das gelbe Lesegerät an der Sperre. Viele Karten aus dem Ausland funktionieren, aber nicht alle."
           }
         }
       }
