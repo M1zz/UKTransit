@@ -53,6 +53,34 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertGreaterThan(found, sample.count)
     }
 
+    /// 실제 전광판 사진에서 읽은 행선지로 (위키미디어 공용):
+    /// File:EarlsCourtTube_TrainIndicators.jpg, File:London_underground_destinations.jpg
+    func testRealBoardDestinations() throws {
+        // District: Earl's Court → Westminster. 전광판에는 끝까지 안 가는 열차가 더 많이 뜬다
+        let east = try ride("940GZZLUECT", "940GZZLUWSM", line: "district")
+        XCTAssertEqual(east.towards, ["Upminster"])
+        for sign in ["TOWER HILL", "MANSION HOUSE", "PLAISTOW", "DAGENHAM EAST", "BARKING", "UPMINSTER"] {
+            XCTAssertTrue(east.takes(sign: sign), sign)
+        }
+        for sign in ["WIMBLEDON", "RICHMOND", "EALING BROADWAY", "HIGH STREET KENSINGTON"] {
+            XCTAssertFalse(east.takes(sign: sign), sign)
+        }
+        // Northern: 같은 Morden 행이라도 Bank 를 안 지나는 열차가 있다
+        let south = try ride("940GZZLUCTN", "940GZZLUBNK", line: "northern")
+        XCTAssertEqual(south.towards, ["Morden via Bank"])
+        XCTAssertTrue(south.takes(sign: "Morden via Bank"))
+        XCTAssertFalse(south.takes(sign: "Morden via Charing Cross"))
+        // 북쪽으로: "1 Edgware via Bank 1 min", "2 High Barnet via Charing Cross 5 mins"
+        let north = try ride("940GZZLUCPC", "940GZZLUCHX", line: "northern")
+        XCTAssertTrue(north.takes(sign: "High Barnet via Charing Cross"))
+        XCTAssertFalse(north.takes(sign: "Edgware via Bank"))
+    }
+    /// 이 노선을 한 번 타고 가는 구간.
+    private func ride(_ from: String, _ to: String, line: String) throws -> Ride {
+        let a = try XCTUnwrap(network.station(from)), b = try XCTUnwrap(network.station(to))
+        return try XCTUnwrap(planner.ride(on: line, from: a, to: b))
+    }
+
     /// 탄 구간이 그 노선의 한 갈래 위에 순서대로 놓여 있는가.
     private func runs(_ ride: Ride) -> Bool {
         let ids = ride.stops.map(\.id)
