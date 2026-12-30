@@ -114,22 +114,6 @@
         }
       }
     },
-    "역 이름" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Station name"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "역 이름"
-          }
-        }
-      }
-    },
     "닫기" : {
       "localizations" : {
         "en" : {
@@ -780,6 +764,470 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "길 찾기"
+          }
+        }
+      }
+    },
+    "공항과 가 볼 곳" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Airports and sights"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "공항과 가 볼 곳"
+          }
+        }
+      }
+    },
+    "모든 역" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All stations"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 역"
+          }
+        }
+      }
+    },
+    "역이나 가 볼 곳" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Station or sight"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "역이나 가 볼 곳"
+          }
+        }
+      }
+    },
+    "처음 타는 사람 안내" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "First-time rider guide"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "처음 타는 사람 안내"
+          }
+        }
+      }
+    },
+    "런던 지하철 처음 타기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your first Tube ride"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "런던 지하철 처음 타기"
+          }
+        }
+      }
+    },
+    "히스로 공항 2, 3 터미널" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heathrow Airport Terminals 2 and 3"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "히스로 공항 2, 3 터미널"
+          }
+        }
+      }
+    },
+    "히스로 공항 4 터미널" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heathrow Airport Terminal 4"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "히스로 공항 4 터미널"
+          }
+        }
+      }
+    },
+    "히스로 공항 5 터미널" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heathrow Airport Terminal 5"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "히스로 공항 5 터미널"
+          }
+        }
+      }
+    },
+    "런던 시티 공항" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "London City Airport"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "런던 시티 공항"
+          }
+        }
+      }
+    },
+    "유로스타 타는 곳 (세인트 판크라스)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eurostar (St Pancras)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "유로스타 타는 곳 (세인트 판크라스)"
+          }
+        }
+      }
+    },
+    "빅벤, 웨스트민스터 사원" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Big Ben and Westminster Abbey"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "빅벤, 웨스트민스터 사원"
+          }
+        }
+      }
+    },
+    "런던 탑, 타워 브리지" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tower of London and Tower Bridge"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "런던 탑, 타워 브리지"
+          }
+        }
+      }
+    },
+    "대영박물관" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "British Museum"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대영박물관"
+          }
+        }
+      }
+    },
+    "자연사박물관, V&A 박물관" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Natural History Museum and the V&A"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자연사박물관, V&A 박물관"
+          }
+        }
+      }
+    },
+    "코번트 가든" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Covent Garden"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "코번트 가든"
+          }
+        }
+      }
+    },
+    "캠든 마켓" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camden Market"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "캠든 마켓"
+          }
+        }
+      }
+    },
+    "그리니치" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Greenwich"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그리니치"
+          }
+        }
+      }
+    },
+    "표를 따로 사지 않아도 돼요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You don't need to buy a ticket"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "표를 따로 사지 않아도 돼요"
+          }
+        }
+      }
+    },
+    "비접촉 결제가 되는 카드나 휴대폰을 개찰구의 노란 판에 대면 들어갑니다. 해외에서 만든 카드도 대부분 됩니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touch a contactless card or your phone on the yellow reader at the gate. Most cards from abroad work."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "비접촉 결제가 되는 카드나 휴대폰을 개찰구의 노란 판에 대면 들어갑니다. 해외에서 만든 카드도 대부분 됩니다."
+          }
+        }
+      }
+    },
+    "들어갈 때와 나갈 때 같은 것으로 찍어요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touch in and out with the same card"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "들어갈 때와 나갈 때 같은 것으로 찍어요"
+          }
+        }
+      }
+    },
+    "나갈 때도 같은 카드나 같은 기기를 대야 맞는 요금이 나옵니다. 카드와 휴대폰을 섞어 쓰면 따로 계산됩니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use the same card or the same device when you leave, or you won't be charged the right fare. A card and a phone count as two different payments."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "나갈 때도 같은 카드나 같은 기기를 대야 맞는 요금이 나옵니다. 카드와 휴대폰을 섞어 쓰면 따로 계산됩니다."
+          }
+        }
+      }
+    },
+    "승강장은 방향으로 나뉘어요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Platforms are split by direction"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "승강장은 방향으로 나뉘어요"
+          }
+        }
+      }
+    },
+    "Northbound 는 북쪽, Southbound 는 남쪽, Eastbound 는 동쪽, Westbound 는 서쪽으로 가는 승강장입니다. 승강장 입구의 역 목록에 내릴 역이 있는지 보세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Northbound, Southbound, Eastbound and Westbound tell you which way the trains run. Check the list of stations at the platform entrance for your stop."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Northbound 는 북쪽, Southbound 는 남쪽, Eastbound 는 동쪽, Westbound 는 서쪽으로 가는 승강장입니다. 승강장 입구의 역 목록에 내릴 역이 있는지 보세요."
+          }
+        }
+      }
+    },
+    "전광판의 행선지를 보고 타요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read the destination before you board"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전광판의 행선지를 보고 타요"
+          }
+        }
+      }
+    },
+    "같은 승강장에 행선지가 다른 열차가 옵니다. 이 앱이 알려 주는 행선지와 전광판의 행선지가 같은지 맞춰 보세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trains to different destinations share one platform. Match the destination on the board with the one this app gives you."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "같은 승강장에 행선지가 다른 열차가 옵니다. 이 앱이 알려 주는 행선지와 전광판의 행선지가 같은지 맞춰 보세요."
+          }
+        }
+      }
+    },
+    "에스컬레이터는 오른쪽에 서요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand on the right on escalators"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에스컬레이터는 오른쪽에 서요"
+          }
+        }
+      }
+    },
+    "왼쪽은 걸어가는 사람을 위해 비워 둡니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The left side is kept clear for people walking."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "왼쪽은 걸어가는 사람을 위해 비워 둡니다."
+          }
+        }
+      }
+    },
+    "Way out 이 나가는 길이에요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Way out means exit"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Way out 이 나가는 길이에요"
+          }
+        }
+      }
+    },
+    "갈아탈 때는 노선 이름과 색이 적힌 표지판을 따라가세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To change trains, follow the signs with the name and colour of your line."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "갈아탈 때는 노선 이름과 색이 적힌 표지판을 따라가세요."
           }
         }
       }

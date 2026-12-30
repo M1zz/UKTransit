@@ -17,6 +17,7 @@
 		46BE810C1AE8CF9EC55B5A1E /* PlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7865F3A5DCF0EC5137A29176 /* PlannerView.swift */; };
 		5CE1C181D090A00E15C2C119 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A238EDD40211645D950A517 /* RootView.swift */; };
 		6052B6964D655995AA2D0902 /* LinesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1339903BEEC6F7995EF78914 /* LinesView.swift */; };
+		702B71CA66AD8509DAFA37FA /* GuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5FCD292159BF371E9F7F0AA /* GuideView.swift */; };
 		7710F9C9EA4EA55B2537348A /* Network.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BA6A9EBAFDA2AE38DDB19DE /* Network.swift */; };
 		9474ECCC708ECA0577F236B9 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A33AF8CA6F225C151BA5CD3D /* AboutView.swift */; };
 		A1636300340DE42E73D2D551 /* NetworkMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66D140802AE4E585303AC426 /* NetworkMapView.swift */; };
@@ -59,6 +60,7 @@
 		A4B292B22F6A85D7A15C5928 /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
 		B94C73EA9837A32EAAF7323C /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		C5A74828FCEC31005AB9C57F /* UKTransitSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UKTransitSpec.swift; sourceTree = "<group>"; };
+		D5FCD292159BF371E9F7F0AA /* GuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideView.swift; sourceTree = "<group>"; };
 		DEF9223DFA5FB3F1D52D8087 /* UKTransitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = UKTransitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E2E83514EEED7F47D9B6C6BD /* UKTransit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = UKTransit.entitlements; sourceTree = "<group>"; };
 		E5D1AEBF3D7C2D419A7EAB0D /* RoutePlannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutePlannerTests.swift; sourceTree = "<group>"; };
@@ -152,6 +154,7 @@
 			children = (
 				A33AF8CA6F225C151BA5CD3D /* AboutView.swift */,
 				7E0A49BF51CBD6B7F92849D7 /* Components.swift */,
+				D5FCD292159BF371E9F7F0AA /* GuideView.swift */,
 				1339903BEEC6F7995EF78914 /* LinesView.swift */,
 				66D140802AE4E585303AC426 /* NetworkMapView.swift */,
 				7865F3A5DCF0EC5137A29176 /* PlannerView.swift */,
@@ -286,6 +289,7 @@
 				9474ECCC708ECA0577F236B9 /* AboutView.swift in Sources */,
 				BA43618FFAFB7EAAB15DFE72 /* City.swift in Sources */,
 				35481FCC44EC8FDD3599C578 /* Components.swift in Sources */,
+				702B71CA66AD8509DAFA37FA /* GuideView.swift in Sources */,
 				6052B6964D655995AA2D0902 /* LinesView.swift in Sources */,
 				7710F9C9EA4EA55B2537348A /* Network.swift in Sources */,
 				A1636300340DE42E73D2D551 /* NetworkMapView.swift in Sources */,
