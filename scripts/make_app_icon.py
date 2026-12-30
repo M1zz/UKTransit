@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """앱 아이콘: 길찾기 시리즈와 같은 열차 정면. 색과 앞 유리창만 이 나라 것.
-빨강 바탕(#C8102E). 유리창은 남색에 흰 · 빨강 십자와 대각선: 유니언 잭을 떠올리게
+남색 바탕에 빨간 열차(#C8102E). 유리창은 왕관: 국기 대신 영국을 떠올리게
 
   python3 scripts/make_app_icon.py
 
@@ -14,11 +14,13 @@ from PIL import Image, ImageDraw
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 S = 4
 N = 1024 * S
-TOP = (214, 40, 57)
-BOTTOM = (160, 14, 38)
-LAMP = (1, 33, 105)
-SIGN = (1, 33, 105)
+TOP = (6, 44, 128)
+BOTTOM = (1, 25, 84)
 WHITE = (255, 255, 255)
+LAMP = WHITE
+SIGN = WHITE
+# 차체: 런던의 빨강
+BODY = (200, 16, 46)
 # 앞 유리창
 WX, WY, WW, WH = 330, 304, 364, 216
 
@@ -30,15 +32,14 @@ def s(*v):
 def flag(d):
     """유리창 안 그림. 좌표는 유리창 왼쪽 위가 (0, 0), 크기 WW x WH."""
     navy, red = (1, 33, 105), (200, 16, 46)
-    d.rectangle(s(0, 0, WW, WH), fill=navy)
-    # 대각선 둘: 흰 띠 위에 가는 빨강
-    for width, color in ((46, WHITE), (16, red)):
-        d.line(s(0, 0, WW, WH), fill=color, width=width * S)
-        d.line(s(0, WH, WW, 0), fill=color, width=width * S)
-    # 가운데 십자: 흰 띠 위에 빨강
-    for width, color in ((76, WHITE), (44, red)):
-        d.rectangle(s(WW / 2 - width / 2, 0, WW / 2 + width / 2, WH), fill=color)
-        d.rectangle(s(0, WH / 2 - width / 2, WW, WH / 2 + width / 2), fill=color)
+    d.rectangle(s(0, 0, WW, WH), fill=WHITE)
+    cx, cy = WW / 2, WH / 2 - 6
+    # 왕관: 뾰족한 끝 셋과 아래 띠, 끝마다 빨간 구슬
+    d.polygon(s(cx - 104, cy + 50, cx - 118, cy - 44, cx - 56, cy + 6, cx, cy - 72,
+                cx + 56, cy + 6, cx + 118, cy - 44, cx + 104, cy + 50), fill=navy)
+    d.rounded_rectangle(s(cx - 104, cy + 62, cx + 104, cy + 86), radius=8 * S, fill=navy)
+    for x, y in ((cx - 118, cy - 50), (cx, cy - 78), (cx + 118, cy - 50)):
+        d.ellipse(s(x - 15, y - 15, x + 15, y + 15), fill=red)
 
 
 def main():
@@ -47,7 +48,7 @@ def main():
     for y in range(N):
         t = y / (N - 1)
         d.line([(0, y), (N, y)], fill=tuple(round(a + (b - a) * t) for a, b in zip(TOP, BOTTOM)))
-    d.rounded_rectangle(s(272, 176, 752, 760), radius=120 * S, fill=WHITE)
+    d.rounded_rectangle(s(272, 176, 752, 760), radius=120 * S, fill=BODY)
     d.rounded_rectangle(s(402, 222, 622, 262), radius=20 * S, fill=SIGN)
     window = Image.new("RGB", (WW * S, WH * S))
     flag(ImageDraw.Draw(window))
