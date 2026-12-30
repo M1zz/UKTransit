@@ -27,6 +27,7 @@
 		D727F861B0130E2D7CA9EC14 /* network.json in Resources */ = {isa = PBXBuildFile; fileRef = 6B79CB1B322DF83004D07ED0 /* network.json */; };
 		D7EC1071C45941A32983936F /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = B94C73EA9837A32EAAF7323C /* Localizable.xcstrings */; };
 		D9261D33C581F7AAF747266B /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 45FCC8C1688C512821F14F73 /* AppShortcuts.xcstrings */; };
+		F5CD78ACF0805613185D13BD /* readings.json in Resources */ = {isa = PBXBuildFile; fileRef = 0AF3B602CAC7E9704DED97E5 /* readings.json */; };
 		FCC695A3EB17202FF41C2535 /* RoutePlannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5D1AEBF3D7C2D419A7EAB0D /* RoutePlannerTests.swift */; };
 /* End PBXBuildFile section */
 
@@ -41,6 +42,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0AF3B602CAC7E9704DED97E5 /* readings.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = readings.json; sourceTree = "<group>"; };
 		1339903BEEC6F7995EF78914 /* LinesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinesView.swift; sourceTree = "<group>"; };
 		37B63D8CBC9BE6918F386475 /* UKTransitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UKTransitApp.swift; sourceTree = "<group>"; };
 		3A238EDD40211645D950A517 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
@@ -116,6 +118,7 @@
 				7DB16319D0316146FFFE4F28 /* InfoPlist.xcstrings */,
 				B94C73EA9837A32EAAF7323C /* Localizable.xcstrings */,
 				6B79CB1B322DF83004D07ED0 /* network.json */,
+				0AF3B602CAC7E9704DED97E5 /* readings.json */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -238,8 +241,14 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				Base,
+				de,
 				en,
+				es,
+				fr,
+				ja,
 				ko,
+				"zh-Hans",
+				"zh-Hant",
 			);
 			mainGroup = D6C1730CE1425C8699F5406C;
 			minimizedProjectReferenceProxies = 1;
@@ -268,6 +277,7 @@
 				D7EC1071C45941A32983936F /* Localizable.xcstrings in Resources */,
 				CCB4F3AF3E29F11BAC23A52F /* PrivacyInfo.xcprivacy in Resources */,
 				D727F861B0130E2D7CA9EC14 /* network.json in Resources */,
+				F5CD78ACF0805613185D13BD /* readings.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
