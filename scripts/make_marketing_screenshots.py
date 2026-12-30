@@ -21,7 +21,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "docs" / "screenshots" / "raw"
 OUT = ROOT / "docs" / "screenshots" / "marketing"
 W, H = 1242, 2688
-LOCALES = ["ko", "en"]
+LOCALES = ["ko", "en", "ja", "zh-Hans", "zh-Hant", "es", "fr", "de"]
 
 # (파일 이름, 원본 화면, 배치): 순서가 스토어 순서이고 shots[] 순서와 같다
 SLIDES = [
@@ -39,7 +39,31 @@ SHOTS = {'ko': [('어느 열차를 타야 할까요?', '출발역과 도착역�
  'en': [('Which train is yours?', 'Pick two stations and see the way'),
         ('Match the platform sign', 'See the exact destination to look for, like Morden via Bank'),
         ('Every line, every branch', '19 lines, from the Underground to the Elizabeth line'),
-        ('All stations on one map', '428 London stations in their line colours')]}
+        ('All stations on one map', '428 London stations in their line colours')],
+ 'ja': [('どの列車に乗ればいい？', '出発駅と到着駅を選ぶだけで行き方がわかります'),
+        ('案内板の行き先そのまま', 'Morden via Bank のように乗る列車をそのまま表示'),
+        ('路線ごとの行き先がわかる', '地下鉄から Elizabeth line まで19路線'),
+        ('マップで駅をひと目で', '路線カラーのままロンドンの428駅')],
+ 'zh-Hans': [('该上哪一趟车？', '选好出发站和到达站，就告诉你怎么走'),
+             ('和显示屏上的终点站一样', '像 Morden via Bank 这样，原样告诉你该坐哪趟'),
+             ('每条线路开往哪里', '从地铁到 Elizabeth line，共 19 条线路'),
+             ('地图上一眼看清车站', '按线路颜色显示伦敦 428 个车站')],
+ 'zh-Hant': [('該搭哪一班車？', '選好出發站和抵達站，就告訴你怎麼走'),
+             ('和看板上的終點一樣', '像 Morden via Bank 這樣，原樣告訴你該搭哪班'),
+             ('每條路線開往哪裡', '從地鐵到 Elizabeth line，共 19 條路線'),
+             ('地圖上一眼看清車站', '依路線顏色顯示倫敦 428 個車站')],
+ 'es': [('¿Qué tren es el tuyo?', 'Elige dos estaciones y verás el camino'),
+        ('Igual que en el panel', 'Verás el destino exacto, como Morden via Bank'),
+        ('Cada línea, cada ramal', '19 líneas, del metro a la Elizabeth line'),
+        ('Todas las estaciones', '428 estaciones de Londres con el color de su línea')],
+ 'fr': [('Quel train prendre ?', 'Choisissez deux stations et suivez le trajet'),
+        ('Comme sur le panneau', 'La destination exacte à repérer, comme Morden via Bank'),
+        ('Chaque ligne et branche', '19 lignes, du métro à l’Elizabeth line'),
+        ('Toutes les stations', '428 stations de Londres aux couleurs de leur ligne')],
+ 'de': [('Welcher Zug ist deiner?', 'Zwei Stationen wählen und den Weg sehen'),
+        ('Wie auf der Anzeige', 'Das genaue Fahrtziel, etwa Morden via Bank'),
+        ('Jede Linie, jeder Ast', '19 Linien, von der U-Bahn bis zur Elizabeth line'),
+        ('Alle Stationen im Blick', '428 Londoner Stationen in ihren Linienfarben')]}
 
 BASE_CSS = f"""
 * {{ margin:0; padding:0; box-sizing:border-box; }}
