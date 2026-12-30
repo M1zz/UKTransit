@@ -29,10 +29,22 @@ SPEC = {
 
 # 문구: 헤더는 한 가지 약속(소개 페이지 첫 문장과 같은 말), 검색 결과는 스크린샷 1장과 같은 이야기.
 #   header: [눈썹글, 헤드라인] · search: [눈썹글, 헤드라인, 보조 한 줄]. 눈썹글은 검색창에 칠 말.
-LOCALES = ["ko", "en"]
+LOCALES = ["ko", "en", "ja", "zh-Hans", "zh-Hant", "es", "fr", "de"]
 COPY = {'ko': {'header': ('런던 지하철 여행', '어느 열차를 타야 할까요?'), 'search': ('런던 지하철 길찾기', '전광판의 행선지<br>그대로', '타야 하는 열차를 영어 그대로 보여 줘요')},
  'en': {'header': ('London by train', 'Which train is yours?'),
-        'search': ('London route finder', 'Match the<br>platform sign', 'See the exact destination to look for')}}
+        'search': ('London route finder', 'Match the<br>platform sign', 'See the exact destination to look for')},
+ 'ja': {'header': ('ロンドン地下鉄の旅', 'どの列車に乗ればいい？'),
+        'search': ('ロンドン地下鉄の乗換案内', '案内板の行き先<br>そのまま', '乗る列車を英語の表記のまま表示')},
+ 'zh-Hans': {'header': ('伦敦地铁出行', '该上哪一趟车？'),
+             'search': ('伦敦地铁路线查询', '和显示屏上<br>一模一样', '要坐的列车按英文原样显示')},
+ 'zh-Hant': {'header': ('倫敦地鐵旅行', '該搭哪一班車？'),
+             'search': ('倫敦地鐵路線查詢', '和看板上<br>一模一樣', '要搭的列車照英文原樣顯示')},
+ 'es': {'header': ('Londres en metro', '¿Qué tren es el tuyo?'),
+        'search': ('Rutas del metro de Londres', 'Igual que<br>en el panel', 'Verás el destino exacto que debes buscar')},
+ 'fr': {'header': ('Londres en métro', 'Quel train prendre ?'),
+        'search': ('Itinéraires du métro de Londres', 'Comme sur<br>le panneau', 'La destination exacte à repérer')},
+ 'de': {'header': ('London mit der U-Bahn', 'Welcher Zug ist deiner?'),
+        'search': ('Routen für die Londoner U-Bahn', 'Wie auf der<br>Anzeige', 'Das genaue Fahrtziel auf einen Blick')}}
 
 
 def copy(lang, kind):

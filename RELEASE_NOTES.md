@@ -1,5 +1,63 @@
 # 릴리즈 노트
 
+## 2026.53.2
+
+### 앱스토어 (한국어)
+
+처음 타는 분을 위한 안내가 생겼어요
+공항과 관광지 이름으로 역을 골라요
+역 이름을 읽는 소리와 함께 보여 드려요
+일본어와 중국어 등 여섯 언어를 더했어요
+
+### App Store (English)
+
+A new guide for your first ride
+Pick a station by airport or sight
+Station readings in Japanese and Chinese
+Now available in six more languages
+
+### 앱스토어 (일본어)
+
+はじめて乗る方へのガイドができました
+空港や観光スポットの名前で駅を選べます
+駅名にカタカナの読みが付きました
+日本語でお使いいただけるようになりました
+
+### 앱스토어 (중국어 간체)
+
+新增新手乘车指南
+可以按机场和景点的名称选择车站
+站名下方会显示中文译名
+现已支持简体中文
+
+### 앱스토어 (중국어 번체)
+
+新增第一次搭車指南
+可以用機場和景點的名稱選擇車站
+站名下方會顯示中文譯名
+現已支援繁體中文
+
+### 앱스토어 (스페인어)
+
+Nueva guía para tu primer viaje
+Elige estación por aeropuerto o lugar
+Nombres con lectura en japonés y chino
+Ahora también en español
+
+### 앱스토어 (프랑스어)
+
+Nouveau guide du premier trajet
+Stations par aéroport ou lieu à visiter
+Lecture des noms en japonais et chinois
+Désormais disponible en français
+
+### 앱스토어 (독일어)
+
+Neue Tipps für die erste Fahrt
+Station nach Flughafen oder Ort wählen
+Lesehilfe auf Japanisch und Chinesisch
+Jetzt auch auf Deutsch
+
 ## 2026.53.1
 
 ### 앱스토어 (한국어)
