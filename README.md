@@ -28,7 +28,7 @@
 - 길찾기: 출발 · 도착역을 고르면 가장 빠른 길과 덜 갈아타는 길. 구간마다 타도 되는 열차의 행선지를 말한다
 - 노선: 노선마다 행선지 갈래를 골라 그 열차가 서는 역을 본다
 - 지도: 실제 자리에 그은 노선도. 노선을 누르면 그 노선의 역이 보인다
-- 정보: 자료 출처
+- 정보: 앞으로 만들 기능, 의견 보내기, 자료 출처
 
 시간은 역 사이 거리로 어림한 값이다. 요금, 카메라 확인, 실시간 운행은 아직 없다.
 
@@ -37,3 +37,8 @@
 `UKTransit/Resources/network.json`. 출처: Transport for London 공식 API (api.tfl.gov.uk). 노선 색은 손으로 적었다: 확인 필요.
 다시 만들기: `python3 scripts/make_network.py <받은 자료 폴더>` (스크립트 머리말에 받는 법이 있다).
 화면 코드(`Data/` · `Features/`)는 세 나라 앱이 같고 `Data/City.swift` 만 다르다.
+
+## 자료 이용 조건
+
+- Transport for London 의 공개 자료를 씁니다. 앱과 소개 페이지에 "Powered by TfL Open Data" 와 Ordnance Survey 출처를 보입니다.
+- TfL 의 로고 · 원형 표지 같은 브랜드는 쓰지 않고, 공식 앱처럼 보이게 하지 않습니다.

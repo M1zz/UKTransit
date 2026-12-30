@@ -18,7 +18,7 @@ enum City {
         Fear(symbol: "creditcard.trianglebadge.exclamationmark", text: "나갈 때 카드를 안 찍으면 요금을 더 내요"),
     ]
     /// 자료를 쓰는 조건으로 보여야 하는 출처 표시.
-    static let credit = "Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019]."
+    static let credit = "Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019]. This app is not an official Transport for London app."
     static let region = MKCoordinateRegion(
         center: CLLocationCoordinate2D(latitude: 51.5074, longitude: -0.1278),
         span: MKCoordinateSpan(latitudeDelta: 0.35, longitudeDelta: 0.35))
