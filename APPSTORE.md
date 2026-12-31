@@ -562,7 +562,7 @@ https://m1zz.github.io/UKTransit/de/
 
 ## 심사 메모
 
-1. Screen recording: attached to our reply in App Store Connect. It was captured on a physical iPhone 16 and starts from launching the app.
+1. Screen recording: attached to our reply in App Store Connect. It was recorded in the iOS Simulator (iPhone 16) and starts from launching the app.
 
 2. Purpose and audience: this app is for visitors from abroad riding the London Underground, Overground, Elizabeth line and DLR for the first time. It answers three questions that a first-time rider cannot answer from a map alone: which line to take, where to change, and how many stops to ride. It also includes a short guide to how riding works in London (Oyster and contactless cards, platforms and exits).
 
